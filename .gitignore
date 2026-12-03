@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+# Environments
+venv/
+.venv/
+.env/
+# IDE
+.idea/
+.vscode/
+# Large artefacts: weights, logs, raw results (download links are in README / models/README.md)
+*.zip
+*.pt
+*.pth
+*.h5
+*.log
+*.npz
+models/**/
+!models/README.md
+results/raw/
+**/tb/
+*.mp4
+!docs/media/*.gif
