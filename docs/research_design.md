@@ -51,7 +51,7 @@ Same network, initial weights (the BC policy), PPO hyper-parameters, environment
 
 * *Addendum before the main runs:* the `V_scratch` control (H4) and the distance-based speed definition were
   added after the calibration pilot and before any reported run.
-* 5 seeds per variant (seed = PPO seed + environment seed).
+* 3 seeds per variant (seed = PPO seed + environment seed). *Changed from 5 before any main run because of the CPU compute budget (one run ≈ 1.5 h on the author's laptop); reported as a limitation.*
 * Report mean ± 95 % bootstrap CI over seeds; compare variants with Welch's t-test (α = 0.05),
   Holm correction across the pairwise comparisons per metric.
 * "Forgetting curve": naturalness error vs fine-tuning steps (checkpoints every 10 % of training).

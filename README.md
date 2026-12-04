@@ -40,7 +40,7 @@ A detailed description of the theory and the pipeline is in [docs/method.md](doc
 reference dog trot (mocap, Laikago)                       stage 3 (studied)
           │                                             ┌───────────────────────────┐
           ▼                                             │ PPO fine-tuning for speed │
- stage 1: expert PPO  ──rollouts──▶ stage 2: BC + DAgger ─▶│ 4 reward designs × 5 seeds│──▶ gait metrics
+ stage 1: expert PPO  ──rollouts──▶ stage 2: BC + DAgger ─▶│ 5 variants × 3 seeds      │──▶ gait metrics
  (residual actions,               (absolute actions,    └───────────────────────────┘
   assist curriculum)               natural trot)
 ```

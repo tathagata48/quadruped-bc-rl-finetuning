@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Full study: stage 1 -> stage 2 -> 5 variants x 5 seeds -> analysis. Re-running skips finished runs.
+# Full study: stage 1 -> stage 2 -> 5 variants x 3 seeds -> analysis. Re-running skips finished runs.
 # Usage: bash scripts/run_all.sh [seeds...]          e.g.  bash scripts/run_all.sh 0 1 2
 set -euo pipefail
 cd "$(dirname "$0")/.."
-SEEDS=${*:-"0 1 2 3 4"}
+SEEDS=${*:-"0 1 2"}
 [ -f models/expert/expert.zip ] || python scripts/train_expert.py --config config/expert.yaml
 [ -f models/bc/bc_policy.zip ]  || python scripts/train_bc.py --config config/bc.yaml
 [ -f results/bc.json ] || python scripts/evaluate.py --policy models/bc/bc_policy.zip --out results/bc.json
