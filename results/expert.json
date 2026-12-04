@@ -1,0 +1,223 @@
+{
+  "policy": "models/expert/expert.zip",
+  "summary": {
+    "speed": 1.6356968752290317,
+    "progress_speed": 1.6356968752290317,
+    "steady_speed": 1.6299822256554968,
+    "distance": 16.35696875229032,
+    "cot": 1.087636228138052,
+    "gait_error": 0.0010223468981804672,
+    "cadence_ratio": 1.0,
+    "trot_index": 0.85625,
+    "stride_freq": 1.8625,
+    "fall_rate": 0.0,
+    "duty_factor": [
+      0.4425,
+      0.5,
+      0.38416666666666666,
+      0.39708333333333334
+    ]
+  },
+  "episodes": [
+    {
+      "episode": 0,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.658962472355999,
+      "progress_speed": 1.658962472355999,
+      "steady_speed": 1.6484972408351812,
+      "distance": 16.58962472355999,
+      "cot": 1.1074609610987547,
+      "gait_error": 0.0009718228897551948,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.875,
+      "duty_factor": [
+        0.4666666666666667,
+        0.5,
+        0.37916666666666665,
+        0.43333333333333335
+      ],
+      "stride_freq": 1.8125
+    },
+    {
+      "episode": 1,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.570520943568485,
+      "progress_speed": 1.570520943568485,
+      "steady_speed": 1.5412455646392789,
+      "distance": 15.70520943568485,
+      "cot": 1.1248333647444337,
+      "gait_error": 0.0008739165669510949,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.8125,
+      "duty_factor": [
+        0.45416666666666666,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "stride_freq": 1.875
+    },
+    {
+      "episode": 2,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.6288672802802808,
+      "progress_speed": 1.6288672802802808,
+      "steady_speed": 1.6281083107775445,
+      "distance": 16.288672802802807,
+      "cot": 1.0705154628023734,
+      "gait_error": 0.0009686885283494129,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.875,
+      "duty_factor": [
+        0.4083333333333333,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "stride_freq": 1.875
+    },
+    {
+      "episode": 3,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.6648035878933858,
+      "progress_speed": 1.6648035878933858,
+      "steady_speed": 1.6640393661240844,
+      "distance": 16.648035878933857,
+      "cot": 1.084165181553678,
+      "gait_error": 0.0012845884757239224,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.9041666666666667,
+      "duty_factor": [
+        0.45,
+        0.5,
+        0.42083333333333334,
+        0.42083333333333334
+      ],
+      "stride_freq": 1.875
+    },
+    {
+      "episode": 4,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.6387067690989832,
+      "progress_speed": 1.6387067690989832,
+      "steady_speed": 1.6369946334899448,
+      "distance": 16.38706769098983,
+      "cot": 1.0661240917033157,
+      "gait_error": 0.001012056801265379,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.8125,
+      "duty_factor": [
+        0.4375,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "stride_freq": 1.875
+    },
+    {
+      "episode": 5,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.6637315268242392,
+      "progress_speed": 1.6637315268242392,
+      "steady_speed": 1.6637623289522763,
+      "distance": 16.637315268242393,
+      "cot": 1.101834888383257,
+      "gait_error": 0.0009689203512649856,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.875,
+      "duty_factor": [
+        0.4708333333333333,
+        0.5,
+        0.375,
+        0.4375
+      ],
+      "stride_freq": 1.8125
+    },
+    {
+      "episode": 6,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.6575883892826364,
+      "progress_speed": 1.6575883892826364,
+      "steady_speed": 1.649822286553821,
+      "distance": 16.575883892826365,
+      "cot": 1.0620568046085472,
+      "gait_error": 0.0008761506804132816,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.8125,
+      "duty_factor": [
+        0.44583333333333336,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "stride_freq": 1.875
+    },
+    {
+      "episode": 7,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.6158759736759212,
+      "progress_speed": 1.6158759736759212,
+      "steady_speed": 1.6146491628752644,
+      "distance": 16.15875973675921,
+      "cot": 1.079146754169857,
+      "gait_error": 0.0009659859942527661,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.875,
+      "duty_factor": [
+        0.4083333333333333,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "stride_freq": 1.875
+    },
+    {
+      "episode": 8,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.6646360593613305,
+      "progress_speed": 1.6646360593613305,
+      "steady_speed": 1.6651551010104615,
+      "distance": 16.646360593613306,
+      "cot": 1.083146164336631,
+      "gait_error": 0.001285262392620916,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.9083333333333333,
+      "duty_factor": [
+        0.44583333333333336,
+        0.5,
+        0.4166666666666667,
+        0.42916666666666664
+      ],
+      "stride_freq": 1.875
+    },
+    {
+      "episode": 9,
+      "fell": false,
+      "steps": 300,
+      "speed": 1.5932757499490573,
+      "progress_speed": 1.5932757499490573,
+      "steady_speed": 1.5875482612971126,
+      "distance": 15.932757499490572,
+      "cot": 1.0970786079796757,
+      "gait_error": 0.001016076301207717,
+      "cadence_ratio": 1.0,
+      "trot_index": 0.8125,
+      "duty_factor": [
+        0.4375,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "stride_freq": 1.875
+    }
+  ]
+}
