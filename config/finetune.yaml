@@ -1,0 +1,42 @@
+# Stage 3: PPO fine-tuning of the BC policy for speed. Only `extra_reward` differs between variants.
+clip: data/motions/dog_trot.txt
+bc_path: models/bc/bc_policy.zip
+env:
+  action_mode: absolute
+  episode_steps: 300
+  random_init_phase: true
+  max_forward_vel: 4.0
+  anchor_sigma: 0.5
+task_reward:                    # shared by all variants
+  forward_vel: 1.0
+  alive: 0.5
+  lateral: 0.2
+  torque: 0.2
+  action_rate: 0.05
+variants:
+  V0_task: {}
+  V1_style:
+    extra_reward: {pose: 0.5, end_eff: 0.3}
+  V2_style_decay:
+    extra_reward: {pose: 0.5, end_eff: 0.3}
+    style_decay_end_frac: 0.5
+  V3_anchor:
+    extra_reward: {anchor: 0.8}
+  V_scratch:                    # control without imitation learning: same task reward, random init
+    init: scratch
+ppo:
+  total_timesteps: 1000000
+  critic_warmup_steps: 40960
+  n_envs: 2
+  n_steps: 2048
+  batch_size: 512
+  n_epochs: 10
+  learning_rate: 1.0e-4
+  gamma: 0.97
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  log_std_init: -1.5
+  net_arch: [256, 256]          # used by V_scratch (BC policy has the same architecture)
+n_checkpoints: 10
+out_dir: models/finetune
