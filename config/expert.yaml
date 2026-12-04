@@ -1,0 +1,26 @@
+# Stage 1: privileged expert that tracks the reference trot (residual actions around the clip)
+clip: data/motions/dog_trot.txt
+env:
+  action_mode: residual
+  episode_steps: 300            # 10 s at 30 Hz
+  random_init_phase: true
+  assist: 0.3                   # initial value; annealed by the curriculum below
+  reward_weights: {pose: 0.5, joint_vel: 0.05, end_eff: 0.2, root: 0.15, root_vel: 0.1}
+curriculum:
+  assist_start: 0.3             # virtual roll/pitch stabiliser (Yu et al. 2018 style assistance)
+  assist_end_frac: 0.6          # reaches 0 at 60 % of training
+ppo:
+  total_timesteps: 3000000
+  n_envs: 2
+  n_steps: 2048                 # per env
+  batch_size: 512
+  n_epochs: 10
+  learning_rate: 3.0e-4
+  gamma: 0.95
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  net_arch: [256, 256]
+  log_std_init: -1.0
+seed: 0
+out_dir: models/expert
