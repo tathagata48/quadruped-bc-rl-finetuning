@@ -10,7 +10,7 @@ def reference_cycle(clip, n=480):
   return np.array([clip.state(t).joints for t in ts])
 
 
-def gait_naturalness_error(q, ctrl_dt, clip_duration, ref_cycle, cadences=np.linspace(0.5, 2.5, 41), n_phase=48):
+def gait_naturalness_error(q, ctrl_dt, clip_duration, ref_cycle, cadences=np.linspace(0.5, 4.0, 71), n_phase=48):
   """Phase- and cadence-free shape error between a joint trajectory and the reference cycle.
 
   min over cadence c (reference cycles per reference-cycle duration) and phase offset phi of

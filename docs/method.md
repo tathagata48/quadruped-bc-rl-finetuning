@@ -61,7 +61,7 @@ Shared task reward: forward velocity (clipped at 4 m/s) + 0.5 alive − 0.2 (lat
 
 ## 6. Metrics
 
-* **Gait-naturalness error** - min over cadence ratio c ∈ [0.5, 2.5] and phase offset φ of the mean squared
+* **Gait-naturalness error** - min over cadence ratio c ∈ [0.5, 4.0] and phase offset φ of the mean squared
   joint-angle error between the rollout (after a 2 s transient) and the reference cycle replayed at
   cadence c and phase φ. Invariant to phase and to stepping faster or slower; sensitive to gait *shape*.
   Verified on synthetic data (`tests/test_core.py`): a shifted, 1.4× faster reference gives ≈ 0 error and
