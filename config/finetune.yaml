@@ -13,6 +13,10 @@ task_reward:                    # shared by all variants
   lateral: 0.2
   torque: 0.2
   action_rate: 0.05
+# Calibration (pilot, seed 99, not a reported seed): reward terms measured under the BC policy
+# (scripts/measure_reward_terms.py). The pre-registered weights give the style term (V1/V2) and the
+# anchor term (V3) the same share of the per-step reward - 27 % vs 28 % without exploration noise,
+# 5.9 % vs 6.6 % with the training noise (sigma = 0.22) - so they were kept unchanged.
 variants:
   V0_task: {}
   V1_style:
