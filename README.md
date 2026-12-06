@@ -66,7 +66,7 @@ reference dog trot (mocap, Laikago)                       stage 3 (studied)
 ![BC policy trotting](docs/media/bc_trot.gif)
 
 *Behaviour-cloned policy (stage 2) trotting in PyBullet.* Full videos (expert, BC, fine-tuned variants):
-_cloud link added at release time._
+[GitHub Release v1.0](https://github.com/tathagata48/quadruped-bc-rl-finetuning/releases/tag/v1.0)
 
 ## Installation and deployment
 

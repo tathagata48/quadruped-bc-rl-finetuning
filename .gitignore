@@ -23,3 +23,4 @@ results/raw/
 **/tb/
 *.mp4
 !docs/media/*.gif
+release/
