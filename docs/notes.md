@@ -52,3 +52,12 @@ Limitations to mention:
 - Scratch: no gait metrics before 200k (falls < 2 s); gets LESS natural as it gets faster (0.065 -> 0.10).
 - Pareto: all fine-tuned runs far right of BC; nothing fast AND natural -> question for V1-V3. V0 seeds tight, scratch scattered.
 - Videos: BC = compact regular trot like the dog. V0 = wide sprawled stance, legs thrown far forward/back/sideways, lower body, irregular -> scrambling/lunging, not a trot. Scratch = stiff straight "stilt" legs, body turned vs travel direction, bouncing, tips at the end.
+
+### Full results, all 5 variants (Dec 6)
+- All BC-initialised variants dip in speed early, then recover to ~1.9-2.1 m/s. Dip depth: V0 0.56 > V2 ~0.78 > V3 ~0.88 > V1 ~1.24 -> style reward softens the early collapse most.
+- Gait error: V0 highest throughout; V1/V3 consistently slightly lower from ~200k (small, n.s. at the end, p=0.76).
+- V2 tracks V1/V3 while style is on (<500k), then rises towards V0 after it fades -> H3 qualitatively consistent, not significant.
+- Trot index: V0 loses rhythm fastest (0.61 at 100k vs ~0.65-0.71 for V1-V3); all reach ~0.3 later -> protections delay, don't prevent.
+- Pareto: no run near BC; V3 most natural but slower; V1 best single run (0.044, 2.19 m/s); scratch far right.
+- Mechanism: protective terms ~6 % of reward under noise; BC gait falls 8/8 even at noise std 0.05 -> RL must change the gait to survive exploration.
+- H1 supported, H2 not supported (at tested weights), H3 inconclusive/qualitatively consistent, H4 supported for gait quality, not for speed.
