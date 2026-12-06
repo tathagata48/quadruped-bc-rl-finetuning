@@ -61,3 +61,8 @@ Limitations to mention:
 - Pareto: no run near BC; V3 most natural but slower; V1 best single run (0.044, 2.19 m/s); scratch far right.
 - Mechanism: protective terms ~6 % of reward under noise; BC gait falls 8/8 even at noise std 0.05 -> RL must change the gait to survive exploration.
 - H1 supported, H2 not supported (at tested weights), H3 inconclusive/qualitatively consistent, H4 supported for gait quality, not for speed.
+
+### Videos V1/V2/V3 (seed 0, Dec 6)
+- V1, V2, V3 look like V0: wide sprawled stance, legs reaching far forward/back, level low body, irregular scrambling stride - not the BC diagonal trot.
+- Differences between V1-V3 and V0 are not visible by eye; they only show in the metrics (gait error slightly lower).
+- V3 seed 0 episode 0 falls after ~2.8 s (the one fall in V3's 30 evaluation episodes, fall rate 0.033) -> use seed 1 for the demo video.
