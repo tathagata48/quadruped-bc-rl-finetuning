@@ -58,7 +58,7 @@ reference dog trot (mocap, Laikago)                       stage 3 (studied)
 > This project uses PyBullet with `motion_imitation`'s Laikago robot and reference motions, Stable-Baselines3 PPO,
 > and BC/DAgger from the `imitation` library (which is built on SB3). The `motion_imitation` training code
 > itself depends on TensorFlow 1.15, gym 0.17 and stable-baselines v2 (Python 3.7) and no longer installs on
-> Ubuntu 22.04 or Colab, so the environment was re-implemented for Gymnasium with the same simulator, robot
+> Ubuntu 22.04, so the environment was re-implemented for Gymnasium with the same simulator, robot
 > and motions.
 
 ## Demonstration (video)
@@ -70,8 +70,8 @@ _cloud link added at release time._
 
 ## Installation and deployment
 
-**Tested on:** Ubuntu 22.04 / WSL2 with Python 3.10 (CPU only, 8 GB RAM is enough) and Google Colab
-(free CPU runtime, Python 3.12). No GPU is needed: all networks are small MLPs.
+**Tested on:** Ubuntu 22.04 / WSL2 with Python 3.10 (CPU only, 8 GB RAM is enough).
+No GPU is needed: all networks are small MLPs.
 
 ### Ubuntu 22.04 (local)
 
@@ -93,12 +93,6 @@ python -m pytest -q tests                                                     # 
 
 Pre-trained expert and BC weights: download `models_v1_expert_bc.zip` (GitHub Release) and run
 `unzip models_v1_expert_bc.zip -d models`. This skips about 2.5 h of training.
-
-### Google Colab
-
-Open [`notebooks/colab_pipeline.ipynb`](notebooks/colab_pipeline.ipynb) in Colab. It keeps the project on
-Google Drive, installs the requirements, and runs or resumes every stage; finished runs are skipped, so the
-study can be spread over several free sessions.
 
 ### Docker (optional)
 
@@ -144,7 +138,6 @@ config/      YAML configs for the three stages
 data/        reference motion clips (+ licence)
 docs/        research design, method description, figures
 models/      (empty) trained weights - see models/README.md
-notebooks/   Colab notebook
 results/     evaluation summaries (raw data linked from the README)
 scripts/     train_expert.py, train_bc.py, finetune.py, evaluate.py, analyze.py, run_all.sh
 src/quadft/  environment, motion clip, metrics, helpers
